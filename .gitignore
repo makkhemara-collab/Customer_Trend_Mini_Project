@@ -1,0 +1,6 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+Screenshot 2026-11-01 at 12.36.02 in the afternoon.png
